@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FCC: JavaScript Calculator</title>
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+  <div id="calculator">
+    <div id="display-container">
+      <div id="display">0</div>
+    </div>
+    <div id="buttons">
+      <button id="clear" class="btn red" onclick="clearDisplay()">AC</button>
+      <button class="btn" onclick="appendToDisplay('/')">/</button>
+      <button class="btn" onclick="appendToDisplay('*')">x</button>
+
+      <button class="btn" onclick="appendToDisplay('7')">7</button>
+      <button class="btn" onclick="appendToDisplay('8')">8</button>
+      <button class="btn" onclick="appendToDisplay('9')">9</button>
+      <button class="btn" onclick="appendToDisplay('-')">-</button>
+
+      <button class="btn" onclick="appendToDisplay('4')">4</button>
+      <button class="btn" onclick="appendToDisplay('5')">5</button>
+      <button class="btn" onclick="appendToDisplay('6')">6</button>
+      <button class="btn" onclick="appendToDisplay('+')">+</button>
+
+      <button class="btn" onclick="appendToDisplay('1')">1</button>
+      <button class="btn" onclick="appendToDisplay('2')">2</button>
+      <button class="btn" onclick="appendToDisplay('3')">3</button>
+      <button id="equals" class="btn blue" onclick="calculate()">=</button>
+      
+      <button id="zero" class="btn" onclick="appendToDisplay('0')">0</button>
+      <button class="btn" onclick="appendToDisplay('.')">.</button>
+    </div>
+  </div>
+
+  <footer>
+    Designed and Coded By<br />
+    <strong>Khadijah Ahmad</strong>
+  </footer>
+
+  <script src="index.js"></script>
+</body>
+</html>

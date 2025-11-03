@@ -1,0 +1,83 @@
+body {
+  background-color: #b3b3cc;
+  font-family: 'Share Tech Mono', monospace;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  margin: 0;
+}
+
+#calculator {
+  background-color: #1a1a1a;
+  border: 2px solid black;
+  width: 300px;
+  box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.5);
+}
+
+#clear{
+    grid-column: span 2;
+}
+
+#display-container {
+  background-color: black;
+  color: white;
+  text-align: right;
+  padding: 10px;
+  font-size: 2rem;
+  border-bottom: 2px solid #000;
+}
+
+#buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-gap: 1px;
+  background-color: black;
+}
+
+.btn {
+  background-color: #4d4d4d;
+  color: white;
+  border: none;
+  padding: 20px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn:hover {
+  background-color: #666;
+}
+
+.red {
+  background-color: #ac3939;
+}
+
+.red:hover {
+  background-color: #b94a48;
+}
+
+.blue {
+  background-color: #004466;
+}
+
+.blue:hover {
+  background-color: #006080;
+}
+
+#zero {
+  grid-column: span 2;
+}
+
+#equals {
+  grid-row: span 2;
+}
+
+
+footer {
+  color: black;
+  text-align: center;
+  margin-top: 15px;
+  font-size: 14px;
+}
